@@ -1,0 +1,3 @@
+0 Aberta
+1 Fechada
+2 Vazio
