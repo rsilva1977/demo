@@ -2,6 +2,7 @@
 
 O modelo foi exportado pelo Teachable Machine (formato Keras 2 / HDF5) e classifica
 cada frame da câmara numa das classes definidas em ``labels.txt``.
+gadsa dsa sdas dga sdg asdg asdg sa dg sadg asd gsad gasdgasd g sadg asdg asd sdag sa dgsa gsg 
 """
 
 import argparse
